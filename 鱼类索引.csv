@@ -1,0 +1,415 @@
+﻿地图,地图ID,中文,英文,模型ID,静态包,动画包,鱼卡
+鹿角湖,location_1,长耳太阳鱼,Longear Sunfish,fish_1_2,static-01-09.zip,motion-01-06.zip,fish_1_2.png
+鹿角湖,location_1,鲤鱼,Common Carp,fish_1_3,static-01-09.zip,motion-01-06.zip,fish_1_3.png
+鹿角湖,location_1,白斑狗鱼,Northern Pike,fish_1_4,static-01-09.zip,motion-01-06.zip,fish_1_4.png
+鹿角湖,location_1,蓝鳃太阳鱼,Bluegill,fish_1_5,static-01-09.zip,motion-01-06.zip,fish_1_5.png
+鹿角湖,location_1,黄鲈,Yellow Perch,fish_1_6,static-01-09.zip,motion-01-06.zip,fish_1_6.png
+鹿角湖,location_1,大口牛胭脂鱼,Bigmouth Buffalo,fish_1_7,static-01-09.zip,motion-01-06.zip,fish_1_7.png
+鹿角湖,location_1,岩太阳鲈,Rock Bass,fish_1_8,static-01-09.zip,motion-01-06.zip,fish_1_8.png
+鹿角湖,location_1,白鲈,White Bass,fish_1_9,static-01-09.zip,motion-01-06.zip,fish_1_9.png
+鹿角湖,location_1,黑刺盖太阳鱼,Black Crappie,fish_1_10,static-01-09.zip,motion-01-06.zip,fish_1_10.png
+鹿角湖,location_1,大口黑鲈,Largemouth Bass,fish_1_11,static-01-09.zip,motion-01-06.zip,fish_1_11.png
+鹿角湖,location_1,江鳕,Burbot,fish_1_12,static-01-09.zip,motion-01-06.zip,fish_1_12.png
+鹿角湖,location_1,玻璃梭鲈,Walleye,fish_1_13,static-01-09.zip,motion-01-06.zip,fish_1_13.png
+鹿角湖,location_1,白刺盖太阳鱼,White Crappie,fish_1_14,static-01-09.zip,motion-01-06.zip,fish_1_14.png
+鹿角湖,location_1,扁头鲶,Flathead Catfish,fish_1_15,static-01-09.zip,motion-01-06.zip,fish_1_15.png
+鹿角湖,location_1,小口黑鲈,Smallmouth Bass,fish_1_16,static-01-09.zip,motion-01-06.zip,fish_1_16.png
+鹿角湖,location_1,北美狗鱼,Muskellunge,fish_1_17,static-01-09.zip,motion-01-06.zip,fish_1_17.png
+鹿角湖,location_1,红耳太阳鱼,Redear Sunfish,fish_1_18,static-01-09.zip,motion-01-06.zip,fish_1_18.png
+鹿角湖,location_1,斑点叉尾鮰,Channel Catfish,fish_1_19,static-01-09.zip,motion-01-06.zip,fish_1_19.png
+鹿角湖,location_1,加拿大梭鲈,Sauger,fish_1_20,static-01-09.zip,motion-01-06.zip,fish_1_20.png
+鹿角湖,location_1,金红马吸口鱼,Golden Redhorse,fish_1_21,static-01-09.zip,motion-01-06.zip,fish_1_21.png
+鹿角湖,location_1,湖鲟,Lake Sturgeon,fish_1_22,static-01-09.zip,motion-01-06.zip,fish_1_22.png
+鹿角湖,location_1,虎纹狗鱼,Tiger Muskie,fish_1_23,static-01-09.zip,motion-01-06.zip,fish_1_23.png
+鹿角湖,location_1,蓝玻璃梭鲈,Blue Walleye,fish_1_24,static-01-09.zip,motion-01-06.zip,fish_1_24.png
+巴伊亚洪达,location_2,羊头鲷,Sheepshead,fish_2_2,static-01-09.zip,motion-01-06.zip,fish_2_2.png
+巴伊亚洪达,location_2,勒氏笛鲷,Lane Snapper,fish_2_3,static-01-09.zip,motion-01-06.zip,fish_2_3.png
+巴伊亚洪达,location_2,海鲢,Ladyfish,fish_2_4,static-01-09.zip,motion-01-06.zip,fish_2_4.png
+巴伊亚洪达,location_2,穆氏笛鲷,Mutton Snapper,fish_2_5,static-01-09.zip,motion-01-06.zip,fish_2_5.png
+巴伊亚洪达,location_2,斑点海鳟,Spotted Sea Trout,fish_2_6,static-01-09.zip,motion-01-06.zip,fish_2_6.png
+巴伊亚洪达,location_2,布氏鲳鲹,Permit,fish_2_7,static-01-09.zip,motion-01-06.zip,fish_2_7.png
+巴伊亚洪达,location_2,硬头海鲶,Hardhead Catfish,fish_2_8,static-01-09.zip,motion-01-06.zip,fish_2_8.png
+巴伊亚洪达,location_2,红石斑鱼,Red Grouper,fish_2_9,static-01-09.zip,motion-01-06.zip,fish_2_9.png
+巴伊亚洪达,location_2,犬齿鲹,Crevalle Jack,fish_2_10,static-01-09.zip,motion-01-06.zip,fish_2_10.png
+巴伊亚洪达,location_2,多须石首鱼,Black Drum,fish_2_11,static-01-09.zip,motion-01-06.zip,fish_2_11.png
+巴伊亚洪达,location_2,黄尾笛鲷,Yellowtail Snapper,fish_2_12,static-01-09.zip,motion-01-06.zip,fish_2_12.png
+巴伊亚洪达,location_2,高体鰤,Greater Amberjack,fish_2_13,static-01-09.zip,motion-01-06.zip,fish_2_13.png
+巴伊亚洪达,location_2,佛罗里达鲳鲹,Florida Pompano,fish_2_14,static-01-09.zip,motion-01-06.zip,fish_2_14.png
+巴伊亚洪达,location_2,眼斑拟石首鱼,Redfish,fish_2_15,static-01-09.zip,motion-01-06.zip,fish_2_15.png
+巴伊亚洪达,location_2,西班牙马鲛,Spanish Mackerel,fish_2_16,static-01-09.zip,motion-01-06.zip,fish_2_16.png
+巴伊亚洪达,location_2,红笛鲷,Red Snapper,fish_2_17,static-01-09.zip,motion-01-06.zip,fish_2_17.png
+巴伊亚洪达,location_2,灰鳞鲀,Grey Triggerfish,fish_2_18,static-01-09.zip,motion-01-06.zip,fish_2_18.png
+巴伊亚洪达,location_2,猪隆头鱼,Hogfish,fish_2_19,static-01-09.zip,motion-01-06.zip,fish_2_19.png
+巴伊亚洪达,location_2,大海鲢,Tarpon,fish_2_20,static-01-09.zip,motion-01-06.zip,fish_2_20.png
+巴伊亚洪达,location_2,旗鱼,Sailfish,fish_2_21,static-01-09.zip,motion-01-06.zip,fish_2_21.png
+巴伊亚洪达,location_2,黑边鳍真鲨,Blacktip Shark,fish_2_22,static-01-09.zip,motion-01-06.zip,fish_2_22.png
+巴伊亚洪达,location_2,白马林鱼,White Marlin,fish_2_23,static-01-09.zip,motion-01-06.zip,fish_2_23.png
+巴伊亚洪达,location_2,巨石斑鱼,Goliath Grouper,fish_2_24,static-01-09.zip,motion-01-06.zip,fish_2_24.png
+拉斯布埃尔塔斯河,location_3,河鲈,Perca,fish_3_2,static-01-09.zip,motion-01-06.zip,fish_3_2.png
+拉斯布埃尔塔斯河,location_3,铲吻鲶,Porthole Shovelnose Catfish,fish_3_3,static-01-09.zip,motion-01-06.zip,fish_3_3.png
+拉斯布埃尔塔斯河,location_3,曼杜巴鲶,Manduba,fish_3_4,static-01-09.zip,motion-01-06.zip,fish_3_4.png
+拉斯布埃尔塔斯河,location_3,金辉鲶,Gilded Catfish,fish_3_5,static-01-09.zip,motion-01-06.zip,fish_3_5.png
+拉斯布埃尔塔斯河,location_3,杂交鳟,Splake,fish_3_6,static-01-09.zip,motion-01-06.zip,fish_3_6.png
+拉斯布埃尔塔斯河,location_3,溪红点鲑,Brook Trout,fish_3_7,static-01-09.zip,motion-01-06.zip,fish_3_7.png
+拉斯布埃尔塔斯河,location_3,湖红点鲑,Lake Trout,fish_3_8,static-01-09.zip,motion-01-06.zip,fish_3_8.png
+拉斯布埃尔塔斯河,location_3,虹鳟,Rainbow Trout,fish_3_9,static-01-09.zip,motion-01-06.zip,fish_3_9.png
+拉斯布埃尔塔斯河,location_3,桂脂鲤,Brycon,fish_3_10,static-01-09.zip,motion-01-06.zip,fish_3_10.png
+拉斯布埃尔塔斯河,location_3,银鲑,Coho Salmon,fish_3_11,static-01-09.zip,motion-01-06.zip,fish_3_11.png
+拉斯布埃尔塔斯河,location_3,褐鳟,Brown Trout,fish_3_12,static-01-09.zip,motion-01-06.zip,fish_3_12.png
+拉斯布埃尔塔斯河,location_3,钢头鳟,Steelhead,fish_3_13,static-01-09.zip,motion-01-06.zip,fish_3_13.png
+拉斯布埃尔塔斯河,location_3,帕库脂鲤,Pacu,fish_3_14,static-01-09.zip,motion-01-06.zip,fish_3_14.png
+拉斯布埃尔塔斯河,location_3,地图鱼,Oscar,fish_3_15,static-01-09.zip,motion-01-06.zip,fish_3_15.png
+拉斯布埃尔塔斯河,location_3,眼斑河魟,Ocellate River Stingray,fish_3_16,static-01-09.zip,motion-01-06.zip,fish_3_16.png
+拉斯布埃尔塔斯河,location_3,红鲑,Sockeye Salmon,fish_3_17,static-01-09.zip,motion-01-06.zip,fish_3_17.png
+拉斯布埃尔塔斯河,location_3,陆封太平洋鲑,Landlocked Pacific Salmon,fish_3_18,static-01-09.zip,motion-01-06.zip,fish_3_18.png
+拉斯布埃尔塔斯河,location_3,短尾河魟,Short-Tailed River Stingray,fish_3_19,static-01-09.zip,motion-01-06.zip,fish_3_19.png
+拉斯布埃尔塔斯河,location_3,苏鲁比鲶,Surubi,fish_3_20,static-01-09.zip,motion-01-06.zip,fish_3_20.png
+拉斯布埃尔塔斯河,location_3,帝王鲑,King Salmon,fish_3_21,static-01-09.zip,motion-01-06.zip,fish_3_21.png
+拉斯布埃尔塔斯河,location_3,虎利齿脂鲤,Tararira,fish_3_22,static-01-09.zip,motion-01-06.zip,fish_3_22.png
+拉斯布埃尔塔斯河,location_3,黄金河虎,Golden Dorado,fish_3_23,static-01-09.zip,motion-01-06.zip,fish_3_23.png
+拉斯布埃尔塔斯河,location_3,海生褐鳟,Sea-Run Brown Trout,fish_3_24,static-01-09.zip,motion-01-06.zip,fish_3_24.png
+牡蛎湾,location_4,珊瑚鳟,Coral Trout,fish_4_2,static-01-09.zip,motion-01-06.zip,fish_4_2.png
+牡蛎湾,location_4,黄鹂无齿鲹,Golden Trevally,fish_4_3,static-01-09.zip,motion-01-06.zip,fish_4_3.png
+牡蛎湾,location_4,尖吻鲈,Barramundi Cod,fish_4_4,static-01-09.zip,motion-01-06.zip,fish_4_4.png
+牡蛎湾,location_4,蓝点珊瑚鳟,Blue-Spotted Coral Trout,fish_4_5,static-01-09.zip,motion-01-06.zip,fish_4_5.png
+牡蛎湾,location_4,鞍尾笛鲷,Saddletail Seaperch,fish_4_6,static-01-09.zip,motion-01-06.zip,fish_4_6.png
+牡蛎湾,location_4,波纹唇鱼,Humphead Wrasse,fish_4_7,static-01-09.zip,motion-01-06.zip,fish_4_7.png
+牡蛎湾,location_4,金斑隆头鱼,Gold-Spotted Wrasse,fish_4_8,static-01-09.zip,motion-01-06.zip,fish_4_8.png
+牡蛎湾,location_4,彩虹鹦嘴鱼,Rainbow Parrotfish,fish_4_9,static-01-09.zip,motion-01-06.zip,fish_4_9.png
+牡蛎湾,location_4,红线鳞鲀,Red-lined Triggerfish,fish_4_10,static-01-09.zip,motion-01-06.zip,fish_4_10.png
+牡蛎湾,location_4,蓝吊,Blue Tang,fish_4_11,static-01-09.zip,motion-01-06.zip,fish_4_11.png
+牡蛎湾,location_4,小丑齿唇鱼,Harlequin Tuskfish,fish_4_12,static-01-09.zip,motion-01-06.zip,fish_4_12.png
+牡蛎湾,location_4,红喉裸颊鲷,Redthroat Emperor,fish_4_13,static-01-09.zip,motion-01-06.zip,fish_4_13.png
+牡蛎湾,location_4,蜂巢石斑鱼,Honeycomb Rock Cod,fish_4_14,static-01-09.zip,motion-01-06.zip,fish_4_14.png
+牡蛎湾,location_4,蓝鹦嘴鱼,Blue Parrotfish,fish_4_15,static-01-09.zip,motion-01-06.zip,fish_4_15.png
+牡蛎湾,location_4,大斑鳞鲀,Big-Spotted Triggerfish,fish_4_16,static-01-09.zip,motion-01-06.zip,fish_4_16.png
+牡蛎湾,location_4,红胸隆头鱼,Scarlet Breasted Wrasse,fish_4_17,static-01-09.zip,motion-01-06.zip,fish_4_17.png
+牡蛎湾,location_4,白鳍礁鲨,White-tipped Reef Shark,fish_4_18,static-01-09.zip,motion-01-06.zip,fish_4_18.png
+牡蛎湾,location_4,蓝带神仙鱼,Blue-banded Angelfish,fish_4_19,static-01-09.zip,motion-01-06.zip,fish_4_19.png
+牡蛎湾,location_4,黑枪鱼,Black Marlin,fish_4_20,static-01-09.zip,motion-01-06.zip,fish_4_20.png
+牡蛎湾,location_4,路氏双髻鲨,Scalloped Hammerhead Shark,fish_4_21,static-01-09.zip,motion-01-06.zip,fish_4_21.png
+牡蛎湾,location_4,蝠鲼,Manta Ray,fish_4_22,static-01-09.zip,motion-01-06.zip,fish_4_22.png
+牡蛎湾,location_4,鼬鲨,Tiger Shark,fish_4_23,static-01-09.zip,motion-01-06.zip,fish_4_23.png
+牡蛎湾,location_4,土豆石斑鱼,Giant Potato Cod,fish_4_24,static-01-09.zip,motion-01-06.zip,fish_4_24.png
+马德拉,location_5,竹荚鱼,Atlantic Horse Mackerel,fish_5_2,static-01-09.zip,motion-01-06.zip,fish_5_2.png
+马德拉,location_5,沙戈石鲈,Sargo,fish_5_3,static-01-09.zip,motion-01-06.zip,fish_5_3.png
+马德拉,location_5,鲣鱼,Skipjack Tuna,fish_5_4,static-01-09.zip,motion-01-06.zip,fish_5_4.png
+马德拉,location_5,带纹猪隆头鱼,Barred Hogfish,fish_5_5,static-01-09.zip,motion-01-06.zip,fish_5_5.png
+马德拉,location_5,扁鲹,Bluefish,fish_5_6,static-01-09.zip,motion-01-06.zip,fish_5_6.png
+马德拉,location_5,彩饰鮨,Painted Comber,fish_5_7,static-01-09.zip,motion-01-06.zip,fish_5_7.png
+马德拉,location_5,刺鲅,Wahoo,fish_5_8,static-01-09.zip,motion-01-06.zip,fish_5_8.png
+马德拉,location_5,帕戈笛鲷,Pargo,fish_5_9,static-01-09.zip,motion-01-06.zip,fish_5_9.png
+马德拉,location_5,长鳍金枪鱼,Albacore,fish_5_10,static-01-09.zip,motion-01-06.zip,fish_5_10.png
+马德拉,location_5,翅鲨,Tope Shark,fish_5_11,static-01-09.zip,motion-01-06.zip,fish_5_11.png
+马德拉,location_5,大眼金枪鱼,Big Eye Tuna,fish_5_12,static-01-09.zip,motion-01-06.zip,fish_5_12.png
+马德拉,location_5,狐鲣,Bonito,fish_5_13,static-01-09.zip,motion-01-06.zip,fish_5_13.png
+马德拉,location_5,黄鳍金枪鱼,Yellowfin Tuna,fish_5_14,static-01-09.zip,motion-01-06.zip,fish_5_14.png
+马德拉,location_5,大青鲨,Blue Shark,fish_5_15,static-01-09.zip,motion-01-06.zip,fish_5_15.png
+马德拉,location_5,鹰鲼,Common Eagle Ray,fish_5_16,static-01-09.zip,motion-01-06.zip,fish_5_16.png
+马德拉,location_5,暗石斑鱼,Dusky Grouper,fish_5_17,static-01-09.zip,motion-01-06.zip,fish_5_17.png
+马德拉,location_5,鳕鱼,Bacalhau,fish_5_18,static-01-09.zip,motion-01-06.zip,fish_5_18.png
+马德拉,location_5,大梭鱼,Great Barracuda,fish_5_19,static-01-09.zip,motion-01-06.zip,fish_5_19.png
+马德拉,location_5,沙丁鱼,Sardine,fish_5_20,static-01-09.zip,motion-01-06.zip,fish_5_20.png
+马德拉,location_5,长吻枪鱼,Longbill Spearfish,fish_5_21,static-01-09.zip,motion-01-06.zip,fish_5_21.png
+马德拉,location_5,无沟双髻鲨,Smooth Hammerhead,fish_5_22,static-01-09.zip,motion-01-06.zip,fish_5_22.png
+马德拉,location_5,蓝枪鱼,Blue Marlin,fish_5_23,static-01-09.zip,motion-01-06.zip,fish_5_23.png
+马德拉,location_5,蓝鳍金枪鱼,Bluefin Tuna,fish_5_24,static-01-09.zip,motion-01-06.zip,fish_5_24.png
+杜布罗夫尼克,location_6,鲭鱼,Mackerel,fish_6_2,static-01-09.zip,motion-01-06.zip,fish_6_2.png
+杜布罗夫尼克,location_6,小鲔,Little Tunny,fish_6_3,static-01-09.zip,motion-01-06.zip,fish_6_3.png
+杜布罗夫尼克,location_6,齿鲷,Dentex,fish_6_4,static-01-09.zip,motion-01-06.zip,fish_6_4.png
+杜布罗夫尼克,location_6,金头鲷,Gilt Head,fish_6_5,static-01-09.zip,motion-01-06.zip,fish_6_5.png
+杜布罗夫尼克,location_6,普通方头鲷,Common Pandora,fish_6_6,static-01-09.zip,motion-01-06.zip,fish_6_6.png
+杜布罗夫尼克,location_6,黑尾鲷,Black Tail,fish_6_7,static-01-09.zip,motion-01-06.zip,fish_6_7.png
+杜布罗夫尼克,location_6,海鲷,Sea Bream,fish_6_8,static-01-09.zip,motion-01-06.zip,fish_6_8.png
+杜布罗夫尼克,location_6,海鲂,John Dory,fish_6_9,static-01-09.zip,motion-01-06.zip,fish_6_9.png
+杜布罗夫尼克,location_6,赤鲉,Red Scorpionfish,fish_6_10,static-01-09.zip,motion-01-06.zip,fish_6_10.png
+杜布罗夫尼克,location_6,高体鰤,Greater Amberjack,fish_6_11,static-01-09.zip,motion-01-06.zip,fish_6_11.png
+杜布罗夫尼克,location_6,无须鳕,Hake,fish_6_12,static-01-09.zip,motion-01-06.zip,fish_6_12.png
+杜布罗夫尼克,location_6,海鲈,Sea Bass,fish_6_13,static-01-09.zip,motion-01-06.zip,fish_6_13.png
+杜布罗夫尼克,location_6,金斑石斑鱼,Goldblotch Grouper,fish_6_14,static-01-09.zip,motion-01-06.zip,fish_6_14.png
+杜布罗夫尼克,location_6,地中海鳗,Mediterranean Eel,fish_6_15,static-01-09.zip,motion-01-06.zip,fish_6_15.png
+杜布罗夫尼克,location_6,鲯鳅,Mahi Mahi,fish_6_16,static-01-09.zip,motion-01-06.zip,fish_6_16.png
+杜布罗夫尼克,location_6,𩽾𩾌,Monkfish,fish_6_17,static-01-09.zip,motion-01-06.zip,fish_6_17.png
+杜布罗夫尼克,location_6,小斑星鲨,Lesser Spotted Dogfish,fish_6_18,static-01-09.zip,motion-01-06.zip,fish_6_18.png
+杜布罗夫尼克,location_6,冠金鳞鱼,Crown Squirrelfish,fish_6_19,static-01-09.zip,motion-01-06.zip,fish_6_19.png
+杜布罗夫尼克,location_6,艳美隆头鱼,Ornate Wrasse,fish_6_20,static-01-09.zip,motion-01-06.zip,fish_6_20.png
+杜布罗夫尼克,location_6,斑小鲷,Blotched Picarel,fish_6_21,static-01-09.zip,motion-01-06.zip,fish_6_21.png
+杜布罗夫尼克,location_6,月鱼,Opah,fish_6_22,static-01-09.zip,motion-01-06.zip,fish_6_22.png
+杜布罗夫尼克,location_6,翻车鲀,Ocean Sunfish,fish_6_23,static-01-09.zip,motion-01-06.zip,fish_6_23.png
+杜布罗夫尼克,location_6,红鲂鮄,Red Gurnard,fish_6_24,static-01-09.zip,motion-01-06.zip,fish_6_24.png
+拉姆讷格尔,location_7,巨暹罗鲤,Giant Siamese Carp,fish_7_2,static-01-09.zip,motion-07-12.zip,fish_7_2.png
+拉姆讷格尔,location_7,金结鱼,Golden Mahseer,fish_7_3,static-01-09.zip,motion-07-12.zip,fish_7_3.png
+拉姆讷格尔,location_7,巨虎鱼,Goliath Tiger,fish_7_4,static-01-09.zip,motion-07-12.zip,fish_7_4.png
+拉姆讷格尔,location_7,巨魾,Goonch Catfish,fish_7_5,static-01-09.zip,motion-07-12.zip,fish_7_5.png
+拉姆讷格尔,location_7,虎鲈,Tiger Perch,fish_7_6,static-01-09.zip,motion-07-12.zip,fish_7_6.png
+拉姆讷格尔,location_7,水虎鱼,Water Tiger,fish_7_7,static-01-09.zip,motion-07-12.zip,fish_7_7.png
+拉姆讷格尔,location_7,异形甲鲶,Pleco,fish_7_8,static-01-09.zip,motion-07-12.zip,fish_7_8.png
+拉姆讷格尔,location_7,金眼镜蛇鳢,Golden Cobra Snakehead,fish_7_9,static-01-09.zip,motion-07-12.zip,fish_7_9.png
+拉姆讷格尔,location_7,布氏鳢,Channa Bleheri,fish_7_10,static-01-09.zip,motion-07-12.zip,fish_7_10.png
+拉姆讷格尔,location_7,铠甲弓背鱼,Chitala,fish_7_11,static-01-09.zip,motion-07-12.zip,fish_7_11.png
+拉姆讷格尔,location_7,淡水鲨,Freshwater Shark,fish_7_12,static-01-09.zip,motion-07-12.zip,fish_7_12.png
+拉姆讷格尔,location_7,苏氏鲶,Sutchi Catfish,fish_7_13,static-01-09.zip,motion-07-12.zip,fish_7_13.png
+拉姆讷格尔,location_7,黑龙江鲤,Amur Common Carp,fish_7_14,static-01-09.zip,motion-07-12.zip,fish_7_14.png
+拉姆讷格尔,location_7,攀鲈,Climbing Perch,fish_7_15,static-01-09.zip,motion-07-12.zip,fish_7_15.png
+拉姆讷格尔,location_7,眼斑鳢,Bullseye Snakehead,fish_7_16,static-01-09.zip,motion-07-12.zip,fish_7_16.png
+拉姆讷格尔,location_7,红罗非鱼,Red Tilapia,fish_7_17,static-01-09.zip,motion-07-12.zip,fish_7_17.png
+拉姆讷格尔,location_7,雪鳟,Snow Trout,fish_7_18,static-01-09.zip,motion-07-12.zip,fish_7_18.png
+拉姆讷格尔,location_7,鲻鱼,Grey Mullet,fish_7_19,static-01-09.zip,motion-07-12.zip,fish_7_19.png
+拉姆讷格尔,location_7,虱目鱼,Milkfish,fish_7_20,static-01-09.zip,motion-07-12.zip,fish_7_20.png
+拉姆讷格尔,location_7,珠斑丽鱼,Pearlspot,fish_7_21,static-01-09.zip,motion-07-12.zip,fish_7_21.png
+拉姆讷格尔,location_7,油脂石斑鱼,Greasy Grouper,fish_7_22,static-01-09.zip,motion-07-12.zip,fish_7_22.png
+拉姆讷格尔,location_7,卡特拉鲃,Catla,fish_7_23,static-01-09.zip,motion-07-12.zip,fish_7_23.png
+拉姆讷格尔,location_7,露斯塔野鲮,Rohu,fish_7_24,static-01-09.zip,motion-07-12.zip,fish_7_24.png
+奥卡万戈,location_8,非洲虎鱼,Tiger Fish,fish_8_2,static-01-09.zip,motion-07-12.zip,fish_8_2.png
+奥卡万戈,location_8,非洲梭鱼,African Pike,fish_8_3,static-01-09.zip,motion-07-12.zip,fish_8_3.png
+奥卡万戈,location_8,驼背大口鲈,Humpback Largemouth,fish_8_4,static-01-09.zip,motion-07-12.zip,fish_8_4.png
+奥卡万戈,location_8,细面大口鲈,Thinface Largemouth,fish_8_5,static-01-09.zip,motion-07-12.zip,fish_8_5.png
+奥卡万戈,location_8,赞比西野鲮,Upper Zambezi Labeo,fish_8_6,static-01-09.zip,motion-07-12.zip,fish_8_6.png
+奥卡万戈,location_8,珠宝伴丽鱼,Banded Jewel Cichlid,fish_8_7,static-01-09.zip,motion-07-12.zip,fish_8_7.png
+奥卡万戈,location_8,奥卡万戈罗非鱼,Okavango Tilapia,fish_8_8,static-01-09.zip,motion-07-12.zip,fish_8_8.png
+奥卡万戈,location_8,恩布韦鲈,Nembwe,fish_8_9,static-01-09.zip,motion-07-12.zip,fish_8_9.png
+奥卡万戈,location_8,钝齿非洲鲶,Blunt-Toothed African Catfish,fish_8_10,static-01-09.zip,motion-07-12.zip,fish_8_10.png
+奥卡万戈,location_8,斯氏罗非鱼,Tilapia Sparrmanii,fish_8_11,static-01-09.zip,motion-07-12.zip,fish_8_11.png
+奥卡万戈,location_8,豹斑歧须鮠,Leopard Squeaker,fish_8_12,static-01-09.zip,motion-07-12.zip,fish_8_12.png
+奥卡万戈,location_8,西非肺鱼,West African Lungfish,fish_8_13,static-01-09.zip,motion-07-12.zip,fish_8_13.png
+奥卡万戈,location_8,尖齿胡鲶,Sharptooth Catfish,fish_8_14,static-01-09.zip,motion-07-12.zip,fish_8_14.png
+奥卡万戈,location_8,鲻鱼,Mullet,fish_8_15,static-01-09.zip,motion-07-12.zip,fish_8_15.png
+奥卡万戈,location_8,赞比西矶鲈,Zambezi Grunter,fish_8_16,static-01-09.zip,motion-07-12.zip,fish_8_16.png
+奥卡万戈,location_8,三斑罗非鱼,Threespot Tilapia,fish_8_17,static-01-09.zip,motion-07-12.zip,fish_8_17.png
+奥卡万戈,location_8,银胸鲶,Silver Butter Catfish,fish_8_18,static-01-09.zip,motion-07-12.zip,fish_8_18.png
+奥卡万戈,location_8,大口黄鱼,Largemouth Yellowfish,fish_8_19,static-01-09.zip,motion-07-12.zip,fish_8_19.png
+奥卡万戈,location_8,奥兰治河泥鱼,Orange River Mudfish,fish_8_20,static-01-09.zip,motion-07-12.zip,fish_8_20.png
+奥卡万戈,location_8,东瓶鼻鱼,Eastern Bottlenose,fish_8_21,static-01-09.zip,motion-07-12.zip,fish_8_21.png
+奥卡万戈,location_8,斑点黑鲈,Spotted Bass,fish_8_22,static-01-09.zip,motion-07-12.zip,fish_8_22.png
+奥卡万戈,location_8,开普攀鲈,Cape Kurper,fish_8_23,static-01-09.zip,motion-07-12.zip,fish_8_23.png
+奥卡万戈,location_8,冯杜鲶,Vundu Catfish,fish_8_24,static-01-09.zip,motion-07-12.zip,fish_8_24.png
+基奈河,location_9,帝王鲑,Chinook Salmon,fish_9_2,static-01-09.zip,motion-07-12.zip,fish_9_2.png
+基奈河,location_9,红鲑,Red Salmon,fish_9_3,static-01-09.zip,motion-07-12.zip,fish_9_3.png
+基奈河,location_9,花羔红点鲑,Dolly Varden,fish_9_4,static-01-09.zip,motion-07-12.zip,fish_9_4.png
+基奈河,location_9,刺杜父鱼,Prickly Sculpin,fish_9_5,static-01-09.zip,motion-07-12.zip,fish_9_5.png
+基奈河,location_9,钢头鳟,Steelhead,fish_9_6,static-01-09.zip,motion-07-12.zip,fish_9_6.png
+基奈河,location_9,粉鲑,Pink Salmon,fish_9_7,static-01-09.zip,motion-07-12.zip,fish_9_7.png
+基奈河,location_9,矮小白鲑,Pygmy Whitefish,fish_9_8,static-01-09.zip,motion-07-12.zip,fish_9_8.png
+基奈河,location_9,银鲑,Silver Salmon,fish_9_9,static-01-09.zip,motion-07-12.zip,fish_9_9.png
+基奈河,location_9,虹鳟,River Rainbow Trout,fish_9_10,static-01-09.zip,motion-07-12.zip,fish_9_10.png
+基奈河,location_9,狗鲑,Chum Salmon,fish_9_11,static-01-09.zip,motion-07-12.zip,fish_9_11.png
+基奈河,location_9,江鳕,Burbot,fish_9_12,static-01-09.zip,motion-07-12.zip,fish_9_12.png
+基奈河,location_9,北极茴鱼,Arctic Grayling,fish_9_13,static-01-09.zip,motion-07-12.zip,fish_9_13.png
+基奈河,location_9,白鲟,White Sturgeon,fish_9_14,static-01-09.zip,motion-07-12.zip,fish_9_14.png
+基奈河,location_9,蛇齿单线鱼,Lingcod,fish_9_15,static-01-09.zip,motion-07-12.zip,fish_9_15.png
+基奈河,location_9,割喉鳟,Cutthroat Trout,fish_9_16,static-01-09.zip,motion-07-12.zip,fish_9_16.png
+基奈河,location_9,谢菲白鲑,Sheefish,fish_9_17,static-01-09.zip,motion-07-12.zip,fish_9_17.png
+基奈河,location_9,北极白鲑,Arctic Cisco,fish_9_18,static-01-09.zip,motion-07-12.zip,fish_9_18.png
+基奈河,location_9,阿拉斯加黑鱼,Alaska Blackfish,fish_9_19,static-01-09.zip,motion-07-12.zip,fish_9_19.png
+基奈河,location_9,闪光海鲈,Shiner Perch,fish_9_20,static-01-09.zip,motion-07-12.zip,fish_9_20.png
+基奈河,location_9,长吻吸口鱼,Longnose Sucker,fish_9_21,static-01-09.zip,motion-07-12.zip,fish_9_21.png
+基奈河,location_9,四角杜父鱼,Fourhorn Sculpin,fish_9_22,static-01-09.zip,motion-07-12.zip,fish_9_22.png
+基奈河,location_9,驼背白鲑,Humpback Whitefish,fish_9_23,static-01-09.zip,motion-07-12.zip,fish_9_23.png
+基奈河,location_9,太平洋鳕,Pacific Cod,fish_9_24,static-01-09.zip,motion-07-12.zip,fish_9_24.png
+索科罗岛,location_10,泰坦鳞鲀,Titan Triggerfish,fish_10_2,static-10-18.zip,motion-07-12.zip,fish_10_2.png
+索科罗岛,location_10,矩形鳞鲀,Rectangular Triggerfish,fish_10_3,static-10-18.zip,motion-07-12.zip,fish_10_3.png
+索科罗岛,location_10,黑鳍礁鲨,Blacktip Reef Shark,fish_10_4,static-10-18.zip,motion-07-12.zip,fish_10_4.png
+索科罗岛,location_10,条纹刺尾鱼,Clown Tang,fish_10_5,static-10-18.zip,motion-07-12.zip,fish_10_5.png
+索科罗岛,location_10,白缘角鼻鱼,White Margin Unicorn,fish_10_6,static-10-18.zip,motion-07-12.zip,fish_10_6.png
+索科罗岛,location_10,海鳝,Moray Eel,fish_10_7,static-10-18.zip,motion-07-12.zip,fish_10_7.png
+索科罗岛,location_10,岛鲹,Island Trevally,fish_10_8,static-10-18.zip,motion-07-12.zip,fish_10_8.png
+索科罗岛,location_10,长吻单角鲀,Longnose Filefish,fish_10_9,static-10-18.zip,motion-07-12.zip,fish_10_9.png
+索科罗岛,location_10,蓝箱鲀,Blue Boxfish,fish_10_10,static-10-18.zip,motion-07-12.zip,fish_10_10.png
+索科罗岛,location_10,黑斑河豚,Blackspotted Pufferfish,fish_10_11,static-10-18.zip,motion-07-12.zip,fish_10_11.png
+索科罗岛,location_10,千年笛鲷,Red Emperor Snapper,fish_10_12,static-10-18.zip,motion-07-12.zip,fish_10_12.png
+索科罗岛,location_10,麒麟鱼,Mandarinfish,fish_10_13,static-10-18.zip,motion-07-12.zip,fish_10_13.png
+索科罗岛,location_10,绚丽拟雀鲷,Splendid Dottyback,fish_10_14,static-10-18.zip,motion-07-12.zip,fish_10_14.png
+索科罗岛,location_10,黄吊,Yellow Tang,fish_10_15,static-10-18.zip,motion-07-12.zip,fish_10_15.png
+索科罗岛,location_10,东方胡椒鲷,Oriental Sweetlips,fish_10_16,static-10-18.zip,motion-07-12.zip,fish_10_16.png
+索科罗岛,location_10,毕加索鳞鲀,Picasso Triggerfish,fish_10_17,static-10-18.zip,motion-07-12.zip,fish_10_17.png
+索科罗岛,location_10,巴罗南鱼,Baronang Fish,fish_10_18,static-10-18.zip,motion-07-12.zip,fish_10_18.png
+索科罗岛,location_10,圆头鹦嘴鱼,Bullethead Parrotfish,fish_10_19,static-10-18.zip,motion-07-12.zip,fish_10_19.png
+索科罗岛,location_10,鲳鱼,Pomfret Fish,fish_10_20,static-10-18.zip,motion-07-12.zip,fish_10_20.png
+索科罗岛,location_10,皇帝神仙鱼,Emperor Angelfish,fish_10_21,static-10-18.zip,motion-07-12.zip,fish_10_21.png
+索科罗岛,location_10,刺鲀,Porcupine Fish,fish_10_22,static-10-18.zip,motion-07-12.zip,fish_10_22.png
+索科罗岛,location_10,巨型墨鱼,Giant Cuttlefish,fish_10_23,static-10-18.zip,motion-07-12.zip,fish_10_23.png
+索科罗岛,location_10,浣熊蝴蝶鱼,Racoon Butterflyfish,fish_10_24,static-10-18.zip,motion-07-12.zip,fish_10_24.png
+火山口湖,location_11,卡纳尼红鲑,Kokanee Salmon,fish_11_2,static-10-18.zip,motion-07-12.zip,fish_11_2.png
+火山口湖,location_11,虹鳟,Rainbow Trout,fish_11_3,static-10-18.zip,motion-07-12.zip,fish_11_3.png
+火山口湖,location_11,美洲西鲱,American Shad,fish_11_4,static-10-18.zip,motion-07-12.zip,fish_11_4.png
+火山口湖,location_11,德国褐鳟,German Brown Trout,fish_11_5,static-10-18.zip,motion-07-12.zip,fish_11_5.png
+火山口湖,location_11,牛鳟,Bull Trout,fish_11_6,static-10-18.zip,motion-07-12.zip,fish_11_6.png
+火山口湖,location_11,山白鲑,Mountain Whitefish,fish_11_7,static-10-18.zip,motion-07-12.zip,fish_11_7.png
+火山口湖,location_11,星斑川鲽,Starry Flounder,fish_11_8,static-10-18.zip,motion-07-12.zip,fish_11_8.png
+火山口湖,location_11,桥唇亚口鱼,Bridgelip Sucker,fish_11_9,static-10-18.zip,motion-07-12.zip,fish_11_9.png
+火山口湖,location_11,图伊雅罗鱼,Tui Chub,fish_11_10,static-10-18.zip,motion-07-12.zip,fish_11_10.png
+火山口湖,location_11,草鱼,Grass Carp,fish_11_11,static-10-18.zip,motion-07-12.zip,fish_11_11.png
+火山口湖,location_11,北狗鲤,Northern Pikeminnow,fish_11_12,static-10-18.zip,motion-07-12.zip,fish_11_12.png
+火山口湖,location_11,条纹鲈,Striped Bass,fish_11_13,static-10-18.zip,motion-07-12.zip,fish_11_13.png
+火山口湖,location_11,绿鲟,Green Sturgeon,fish_11_14,static-10-18.zip,motion-07-12.zip,fish_11_14.png
+火山口湖,location_11,虎纹狗鱼,Tiger Muskie,fish_11_15,static-10-18.zip,motion-07-12.zip,fish_11_15.png
+火山口湖,location_11,黑牛鲶,Black Bullhead,fish_11_16,static-10-18.zip,motion-07-12.zip,fish_11_16.png
+火山口湖,location_11,丁鱥,Tench,fish_11_17,static-10-18.zip,motion-07-12.zip,fish_11_17.png
+火山口湖,location_11,红耳太阳鱼,Red Ear Sunfish,fish_11_18,static-10-18.zip,motion-07-12.zip,fish_11_18.png
+火山口湖,location_11,金鳟,Golden Trout,fish_11_19,static-10-18.zip,motion-07-12.zip,fish_11_19.png
+火山口湖,location_11,南瓜籽太阳鱼,Pumpkinseed Sunfish,fish_11_20,static-10-18.zip,motion-07-12.zip,fish_11_20.png
+火山口湖,location_11,绿太阳鱼,Green Sunfish,fish_11_21,static-10-18.zip,motion-07-12.zip,fish_11_21.png
+火山口湖,location_11,暖嘴太阳鱼,Warmouth,fish_11_22,static-10-18.zip,motion-07-12.zip,fish_11_22.png
+火山口湖,location_11,杂交条纹鲈,Hybrid Striped Bass,fish_11_23,static-10-18.zip,motion-07-12.zip,fish_11_23.png
+火山口湖,location_11,蜡烛鱼,Eulachon,fish_11_24,static-10-18.zip,motion-07-12.zip,fish_11_24.png
+佩耶特河,location_12,凿嘴鲦,Chiselmouth,fish_12_2,static-10-18.zip,motion-07-12.zip,fish_12_2.png
+佩耶特河,location_12,大鳞亚口鱼,Largescale Sucker,fish_12_3,static-10-18.zip,motion-07-12.zip,fish_12_3.png
+佩耶特河,location_12,红带鳟,Redband Trout,fish_12_4,static-10-18.zip,motion-07-12.zip,fish_12_4.png
+佩耶特河,location_12,红侧鲦,Redside Shiner,fish_12_5,static-10-18.zip,motion-07-12.zip,fish_12_5.png
+佩耶特河,location_12,长鼻鲦,Longnose Dace,fish_12_6,static-10-18.zip,motion-07-12.zip,fish_12_6.png
+佩耶特河,location_12,斑点鲦,Speckled Dace,fish_12_7,static-10-18.zip,motion-07-12.zip,fish_12_7.png
+佩耶特河,location_12,棕牛鲶,Brown Bullhead,fish_12_8,static-10-18.zip,motion-07-12.zip,fish_12_8.png
+佩耶特河,location_12,环尾鲈,Ring-Tail Perch,fish_12_9,static-10-18.zip,motion-07-12.zip,fish_12_9.png
+佩耶特河,location_12,小口黑鲈,Smallmouth Bass,fish_12_10,static-10-18.zip,motion-07-12.zip,fish_12_10.png
+佩耶特河,location_12,虹鳟,Rainbow Trout,fish_12_11,static-10-18.zip,motion-07-12.zip,fish_12_11.png
+佩耶特河,location_12,山白鲑,Mountain Whitefish,fish_12_12,static-10-18.zip,motion-07-12.zip,fish_12_12.png
+佩耶特河,location_12,泥鲶,Mud Pout,fish_12_13,static-10-18.zip,motion-07-12.zip,fish_12_13.png
+佩耶特河,location_12,铜腹鱼,Copperbelly,fish_12_14,static-10-18.zip,motion-07-12.zip,fish_12_14.png
+佩耶特河,location_12,金环鱼,Goldring,fish_12_15,static-10-18.zip,motion-07-12.zip,fish_12_15.png
+佩耶特河,location_12,桥唇亚口鱼,Bridgelip Sucker,fish_12_16,static-10-18.zip,motion-07-12.zip,fish_12_16.png
+佩耶特河,location_12,杜父鱼,Cottus,fish_12_17,static-10-18.zip,motion-07-12.zip,fish_12_17.png
+佩耶特河,location_12,北梭鲦,Northern Pikeminnow,fish_12_18,static-10-18.zip,motion-07-12.zip,fish_12_18.png
+佩耶特河,location_12,南瓜籽鱼,Pumpkinseed,fish_12_19,static-10-18.zip,motion-07-12.zip,fish_12_19.png
+佩耶特河,location_12,扁头鲶,Flathead Catfish,fish_12_20,static-10-18.zip,motion-07-12.zip,fish_12_20.png
+佩耶特河,location_12,鲤鱼,Common Carp,fish_12_21,static-10-18.zip,motion-07-12.zip,fish_12_21.png
+佩耶特河,location_12,大口黑鲈,Largemouth Bass,fish_12_22,static-10-18.zip,motion-07-12.zip,fish_12_22.png
+佩耶特河,location_12,斑驳杜父鱼,Mottled Sculpin,fish_12_23,static-10-18.zip,motion-07-12.zip,fish_12_23.png
+佩耶特河,location_12,沿岸鳟,Coaster Trout,fish_12_24,static-10-18.zip,motion-07-12.zip,fish_12_24.png
+库卡湖,location_13,灰西鲱,Alewife,fish_13_2,static-10-18.zip,motion-13-18.zip,fish_13_2.png
+库卡湖,location_13,铜鼻鱼,Coppernose,fish_13_3,static-10-18.zip,motion-13-18.zip,fish_13_3.png
+库卡湖,location_13,德国褐鳟,German Brown Trout,fish_13_4,static-10-18.zip,motion-13-18.zip,fish_13_4.png
+库卡湖,location_13,草鱼,White Amur,fish_13_5,static-10-18.zip,motion-13-18.zip,fish_13_5.png
+库卡湖,location_13,金鲦,Golden Shiner,fish_13_6,static-10-18.zip,motion-13-18.zip,fish_13_6.png
+库卡湖,location_13,斑点北美狗鱼,Spotted Muskellunge,fish_13_7,static-10-18.zip,motion-13-18.zip,fish_13_7.png
+库卡湖,location_13,美洲鲈,American Perch,fish_13_8,static-10-18.zip,motion-13-18.zip,fish_13_8.png
+库卡湖,location_13,湖红点鲑,Lake Trout,fish_13_9,static-10-18.zip,motion-13-18.zip,fish_13_9.png
+库卡湖,location_13,湾亚口鱼,Bay Fish,fish_13_10,static-10-18.zip,motion-13-18.zip,fish_13_10.png
+库卡湖,location_13,白鼓鲈,White Drum,fish_13_11,static-10-18.zip,motion-13-18.zip,fish_13_11.png
+库卡湖,location_13,圆白鱼,Round Whitefish,fish_13_12,static-10-18.zip,motion-13-18.zip,fish_13_12.png
+库卡湖,location_13,链纹狗鱼,Chain Pickerel,fish_13_13,static-10-18.zip,motion-13-18.zip,fish_13_13.png
+库卡湖,location_13,红胸太阳鱼,Redbreast Sunfish,fish_13_14,static-10-18.zip,motion-13-18.zip,fish_13_14.png
+库卡湖,location_13,巨口鲈,Kelp Bass,fish_13_15,static-10-18.zip,motion-13-18.zip,fish_13_15.png
+库卡湖,location_13,虎鳟,Tiger Trout,fish_13_16,static-10-18.zip,motion-13-18.zip,fish_13_16.png
+库卡湖,location_13,大西洋鲑,Atlantic Salmon,fish_13_17,static-10-18.zip,motion-13-18.zip,fish_13_17.png
+库卡湖,location_13,秋鲦,Fallfish,fish_13_18,static-10-18.zip,motion-13-18.zip,fish_13_18.png
+库卡湖,location_13,帕洛米诺鳟,Palomino Trout,fish_13_19,static-10-18.zip,motion-13-18.zip,fish_13_19.png
+库卡湖,location_13,美洲银鲈,White Perch,fish_13_20,static-10-18.zip,motion-13-18.zip,fish_13_20.png
+库卡湖,location_13,蓝背鲱,Blueback Herring,fish_13_21,static-10-18.zip,motion-13-18.zip,fish_13_21.png
+库卡湖,location_13,月眼鱼,Mooneye,fish_13_22,static-10-18.zip,motion-13-18.zip,fish_13_22.png
+库卡湖,location_13,彩虹镖鲈,Rainbow Darter,fish_13_23,static-10-18.zip,motion-13-18.zip,fish_13_23.png
+库卡湖,location_13,蓝背红点鲑,Blueback Char,fish_13_24,static-10-18.zip,motion-13-18.zip,fish_13_24.png
+卡波圣卢卡斯,location_14,锯盖鱼,Snook,fish_14_2,static-10-18.zip,motion-13-18.zip,fish_14_2.png
+卡波圣卢卡斯,location_14,蓝金笛鲷,Blue and Gold Snapper,fish_14_3,static-10-18.zip,motion-13-18.zip,fish_14_3.png
+卡波圣卢卡斯,location_14,舟鰤,Pilotfish,fish_14_4,static-10-18.zip,motion-13-18.zip,fish_14_4.png
+卡波圣卢卡斯,location_14,鹦嘴沙鲈,Parrot Sand Bass,fish_14_5,static-10-18.zip,motion-13-18.zip,fish_14_5.png
+卡波圣卢卡斯,location_14,靶心河豚,Bullseye Pufferfish,fish_14_6,static-10-18.zip,motion-13-18.zip,fish_14_6.png
+卡波圣卢卡斯,location_14,独居隆头鱼,Spinster Wrasse,fish_14_7,static-10-18.zip,motion-13-18.zip,fish_14_7.png
+卡波圣卢卡斯,location_14,国王神仙鱼,King Angelfish,fish_14_8,static-10-18.zip,motion-13-18.zip,fish_14_8.png
+卡波圣卢卡斯,location_14,帚尾石斑,Broomtail Grouper,fish_14_9,static-10-18.zip,motion-13-18.zip,fish_14_9.png
+卡波圣卢卡斯,location_14,金点鲈,Goldspotted Bass,fish_14_10,static-10-18.zip,motion-13-18.zip,fish_14_10.png
+卡波圣卢卡斯,location_14,小丑鹰鱼,Clown Hawkfish,fish_14_11,static-10-18.zip,motion-13-18.zip,fish_14_11.png
+卡波圣卢卡斯,location_14,科尔特斯神仙鱼,Cortez Angelfish,fish_14_12,static-10-18.zip,motion-13-18.zip,fish_14_12.png
+卡波圣卢卡斯,location_14,细鳞鳞鲀,Finescale Triggerfish,fish_14_13,static-10-18.zip,motion-13-18.zip,fish_14_13.png
+卡波圣卢卡斯,location_14,条纹笛鲷,Barred Pargo,fish_14_14,static-10-18.zip,motion-13-18.zip,fish_14_14.png
+卡波圣卢卡斯,location_14,条纹旗鱼,Striped Marlin,fish_14_15,static-10-18.zip,motion-13-18.zip,fish_14_15.png
+卡波圣卢卡斯,location_14,墨西哥猪隆头鱼,Mexican Hogfish,fish_14_16,static-10-18.zip,motion-13-18.zip,fish_14_16.png
+卡波圣卢卡斯,location_14,刺鲅,Wahoo,fish_14_17,static-10-18.zip,motion-13-18.zip,fish_14_17.png
+卡波圣卢卡斯,location_14,西拉鲭鱼,Sierra,fish_14_18,static-10-18.zip,motion-13-18.zip,fish_14_18.png
+卡波圣卢卡斯,location_14,托罗鱼,Toro,fish_14_19,static-10-18.zip,motion-13-18.zip,fish_14_19.png
+卡波圣卢卡斯,location_14,太平洋狐鲣,Pacific Bonito,fish_14_20,static-10-18.zip,motion-13-18.zip,fish_14_20.png
+卡波圣卢卡斯,location_14,古巴笛鲷,Cubera Snapper,fish_14_21,static-10-18.zip,motion-13-18.zip,fish_14_21.png
+卡波圣卢卡斯,location_14,鬚鲹,Roosterfish,fish_14_22,static-10-18.zip,motion-13-18.zip,fish_14_22.png
+卡波圣卢卡斯,location_14,太平洋旗鱼,Pacific Sailfish,fish_14_23,static-10-18.zip,motion-13-18.zip,fish_14_23.png
+卡波圣卢卡斯,location_14,灰鲭鲨,Mako Shark,fish_14_24,static-10-18.zip,motion-13-18.zip,fish_14_24.png
+卡多湖,location_15,红鲦,Red Shiner,fish_15_2,static-10-18.zip,motion-13-18.zip,fish_15_2.png
+卡多湖,location_15,黑尾鲦,Blacktail Shiner,fish_15_3,static-10-18.zip,motion-13-18.zip,fish_15_3.png
+卡多湖,location_15,金鲦,Golden Shiner,fish_15_4,static-10-18.zip,motion-13-18.zip,fish_15_4.png
+卡多湖,location_15,白刺盖太阳鱼,White Crappie,fish_15_5,static-10-18.zip,motion-13-18.zip,fish_15_5.png
+卡多湖,location_15,绿太阳鱼,Green Sunfish,fish_15_6,static-10-18.zip,motion-13-18.zip,fish_15_6.png
+卡多湖,location_15,红耳太阳鱼,Redear Sunfish,fish_15_7,static-10-18.zip,motion-13-18.zip,fish_15_7.png
+卡多湖,location_15,长耳太阳鱼,Longear Sunfish,fish_15_8,static-10-18.zip,motion-13-18.zip,fish_15_8.png
+卡多湖,location_15,暖嘴太阳鱼,Warmouth,fish_15_9,static-10-18.zip,motion-13-18.zip,fish_15_9.png
+卡多湖,location_15,黑牛鲶,Black Bullhead,fish_15_10,static-10-18.zip,motion-13-18.zip,fish_15_10.png
+卡多湖,location_15,黄牛鲶,Yellow Bullhead,fish_15_11,static-10-18.zip,motion-13-18.zip,fish_15_11.png
+卡多湖,location_15,淡水鼓鲈,Freshwater Drum,fish_15_12,static-10-18.zip,motion-13-18.zip,fish_15_12.png
+卡多湖,location_15,瓜达卢佩鲈,Guadalupe Bass,fish_15_13,static-10-18.zip,motion-13-18.zip,fish_15_13.png
+卡多湖,location_15,红鼓鱼,Red Drum,fish_15_14,static-10-18.zip,motion-13-18.zip,fish_15_14.png
+卡多湖,location_15,条纹鲈,Striped Bass,fish_15_15,static-10-18.zip,motion-13-18.zip,fish_15_15.png
+卡多湖,location_15,小口牛胭脂鱼,Smallmouth Buffalo,fish_15_16,static-10-18.zip,motion-13-18.zip,fish_15_16.png
+卡多湖,location_15,短吻雀鳝,Shortnose Gar,fish_15_17,static-10-18.zip,motion-13-18.zip,fish_15_17.png
+卡多湖,location_15,弓鳍鱼,Bowfin,fish_15_18,static-10-18.zip,motion-13-18.zip,fish_15_18.png
+卡多湖,location_15,里奥格兰德慈鲷,Rio Grande Cichlid,fish_15_19,static-10-18.zip,motion-13-18.zip,fish_15_19.png
+卡多湖,location_15,斑雀鳝,Spotted Gar,fish_15_20,static-10-18.zip,motion-13-18.zip,fish_15_20.png
+卡多湖,location_15,黑牛胭脂鱼,Black Buffalo,fish_15_21,static-10-18.zip,motion-13-18.zip,fish_15_21.png
+卡多湖,location_15,长吻雀鳝,Longnose Gar,fish_15_22,static-10-18.zip,motion-13-18.zip,fish_15_22.png
+卡多湖,location_15,鳄雀鳝,Alligator Gar,fish_15_23,static-10-18.zip,motion-13-18.zip,fish_15_23.png
+卡多湖,location_15,匙吻鲟,Paddlefish,fish_15_24,static-10-18.zip,motion-13-18.zip,fish_15_24.png
+圣约翰斯,location_16,大西洋鲱,Atlantic Herring,fish_16_2,static-10-18.zip,motion-13-18.zip,fish_16_2.png
+圣约翰斯,location_16,带纹鳉,Banded Killfish,fish_16_3,static-10-18.zip,motion-13-18.zip,fish_16_3.png
+圣约翰斯,location_16,彩虹胡瓜鱼,Rainbow Smelt,fish_16_4,static-10-18.zip,motion-13-18.zip,fish_16_4.png
+圣约翰斯,location_16,犬牙石首鱼,Weakfish,fish_16_5,static-10-18.zip,motion-13-18.zip,fish_16_5.png
+圣约翰斯,location_16,海湾鲑,Bay Salmon,fish_16_6,static-10-18.zip,motion-13-18.zip,fish_16_6.png
+圣约翰斯,location_16,龙虾,Lobster,fish_16_7,static-10-18.zip,motion-13-18.zip,fish_16_7.png
+圣约翰斯,location_16,黑海鲈,Black Sea Bass,fish_16_8,static-10-18.zip,motion-13-18.zip,fish_16_8.png
+圣约翰斯,location_16,羊头鲷,Sheepshead,fish_16_9,static-10-18.zip,motion-13-18.zip,fish_16_9.png
+圣约翰斯,location_16,狭鳕,Pollock,fish_16_10,static-10-18.zip,motion-13-18.zip,fish_16_10.png
+圣约翰斯,location_16,大西洋鳕,Atlantic Cod,fish_16_11,static-10-18.zip,motion-13-18.zip,fish_16_11.png
+圣约翰斯,location_16,北方河豚,Northern Pufferfish,fish_16_12,static-10-18.zip,motion-13-18.zip,fish_16_12.png
+圣约翰斯,location_16,北极红点鲑,Arctic Char,fish_16_13,static-10-18.zip,motion-13-18.zip,fish_16_13.png
+圣约翰斯,location_16,陆封鲑,Landlocked Salmon,fish_16_14,static-10-18.zip,motion-13-18.zip,fish_16_14.png
+圣约翰斯,location_16,白鱼,Whitefish,fish_16_15,static-10-18.zip,motion-13-18.zip,fish_16_15.png
+圣约翰斯,location_16,北方红笛鲷,Northern Red Snapper,fish_16_16,static-10-18.zip,motion-13-18.zip,fish_16_16.png
+圣约翰斯,location_16,军曹鱼,Cobia,fish_16_17,static-10-18.zip,motion-13-18.zip,fish_16_17.png
+圣约翰斯,location_16,美洲黄盖鲽,Winter Flounder,fish_16_18,static-10-18.zip,motion-13-18.zip,fish_16_18.png
+圣约翰斯,location_16,雪花石斑鱼,Snowy Grouper,fish_16_19,static-10-18.zip,motion-13-18.zip,fish_16_19.png
+圣约翰斯,location_16,陶特鱼,Tautog,fish_16_20,static-10-18.zip,motion-13-18.zip,fish_16_20.png
+圣约翰斯,location_16,金眼方头鱼,Goldeneye Tilefish,fish_16_21,static-10-18.zip,motion-13-18.zip,fish_16_21.png
+圣约翰斯,location_16,白斑角鲨,Spiny Dogfish,fish_16_22,static-10-18.zip,motion-13-18.zip,fish_16_22.png
+圣约翰斯,location_16,巨鲈,Giant Seabass,fish_16_23,static-10-18.zip,motion-13-18.zip,fish_16_23.png
+圣约翰斯,location_16,大西洋庸鲽,Atlantic Halibut,fish_16_24,static-10-18.zip,motion-13-18.zip,fish_16_24.png
+蒙托克,location_17,斯库普鲷,Scup,fish_17_2,static-10-18.zip,motion-13-18.zip,fish_17_2.png
+蒙托克,location_17,山核桃鲱,Hickory Shad,fish_17_3,static-10-18.zip,motion-13-18.zip,fish_17_3.png
+蒙托克,location_17,大西洋油鲱,Atlantic Menhaden,fish_17_4,static-10-18.zip,motion-13-18.zip,fish_17_4.png
+蒙托克,location_17,牙鳕,Whiting,fish_17_5,static-10-18.zip,motion-13-18.zip,fish_17_5.png
+蒙托克,location_17,康纳鲷,Cunner,fish_17_6,static-10-18.zip,motion-13-18.zip,fish_17_6.png
+蒙托克,location_17,鲷鱼,Porgy,fish_17_7,static-10-18.zip,motion-13-18.zip,fish_17_7.png
+蒙托克,location_17,塔利威格鱼,Tallywag,fish_17_8,static-10-18.zip,motion-13-18.zip,fish_17_8.png
+蒙托克,location_17,小鳐,Little Skate,fish_17_9,static-10-18.zip,motion-13-18.zip,fish_17_9.png
+蒙托克,location_17,河豚,Blowfish,fish_17_10,static-10-18.zip,motion-13-18.zip,fish_17_10.png
+蒙托克,location_17,北方王石首鱼,Northern Kingfish,fish_17_11,static-10-18.zip,motion-13-18.zip,fish_17_11.png
+蒙托克,location_17,大西洋牙鲆,Fluke,fish_17_12,static-10-18.zip,motion-13-18.zip,fish_17_12.png
+蒙托克,location_17,大西洋金枪鱼,Atlantic Tuna,fish_17_13,static-10-18.zip,motion-13-18.zip,fish_17_13.png
+蒙托克,location_17,美洲鳗鲡,American Eel,fish_17_14,static-10-18.zip,motion-13-18.zip,fish_17_14.png
+蒙托克,location_17,条纹鲂鮄,Striped Searobin,fish_17_15,static-10-18.zip,motion-13-18.zip,fish_17_15.png
+蒙托克,location_17,条纹鲈,Atlantic Striper,fish_17_16,static-10-18.zip,motion-13-18.zip,fish_17_16.png
+蒙托克,location_17,东部陶特鱼,Eastern Tog,fish_17_17,static-10-18.zip,motion-13-18.zip,fish_17_17.png
+蒙托克,location_17,黄尾鲽,Yellowtail Flounder,fish_17_18,static-10-18.zip,motion-13-18.zip,fish_17_18.png
+蒙托克,location_17,蓝线方头鱼,Blueline Tilefish,fish_17_19,static-10-18.zip,motion-13-18.zip,fish_17_19.png
+蒙托克,location_17,牡蛎蟾鱼,Oyster Toadfish,fish_17_20,static-10-18.zip,motion-13-18.zip,fish_17_20.png
+蒙托克,location_17,鮟鱇,Goosefish,fish_17_21,static-10-18.zip,motion-13-18.zip,fish_17_21.png
+蒙托克,location_17,狼鱼,Wolffish,fish_17_22,static-10-18.zip,motion-13-18.zip,fish_17_22.png
+蒙托克,location_17,长尾鲨,Thresher Shark,fish_17_23,static-10-18.zip,motion-13-18.zip,fish_17_23.png
+蒙托克,location_17,大白鲨,Great White Shark,fish_17_24,static-10-18.zip,motion-13-18.zip,fish_17_24.png
+威基瓦奇河,location_18,泥太阳鱼,Mud Sunfish,fish_18_2,static-10-18.zip,motion-13-18.zip,fish_18_2.png
+威基瓦奇河,location_18,飞太阳鱼,Flier Sunfish,fish_18_3,static-10-18.zip,motion-13-18.zip,fish_18_3.png
+威基瓦奇河,location_18,黑尾红马鲤,Blacktail Redhorse,fish_18_4,static-10-18.zip,motion-13-18.zip,fish_18_4.png
+威基瓦奇河,location_18,橙点太阳鱼,Orange-Spotted Sunfish,fish_18_5,static-10-18.zip,motion-13-18.zip,fish_18_5.png
+威基瓦奇河,location_18,帆鳍花鳉,Sailfin Molly,fish_18_6,static-10-18.zip,motion-13-18.zip,fish_18_6.png
+威基瓦奇河,location_18,红眼鲈,Redeye Bass,fish_18_7,static-10-18.zip,motion-13-18.zip,fish_18_7.png
+威基瓦奇河,location_18,蓝罗非鱼,Blue Tilapia,fish_18_8,static-10-18.zip,motion-13-18.zip,fish_18_8.png
+威基瓦奇河,location_18,南方河豚,Southern Pufferfish,fish_18_9,static-10-18.zip,motion-13-18.zip,fish_18_9.png
+威基瓦奇河,location_18,佛罗里达鲈,Florida Bass,fish_18_10,static-10-18.zip,motion-13-18.zip,fish_18_10.png
+威基瓦奇河,location_18,乔克托鲈,Choctaw Bass,fish_18_11,static-10-18.zip,motion-13-18.zip,fish_18_11.png
+威基瓦奇河,location_18,地图鱼,Oscar,fish_18_12,static-10-18.zip,motion-13-18.zip,fish_18_12.png
+威基瓦奇河,location_18,暗影鲈,Shadow Bass,fish_18_13,static-10-18.zip,motion-13-18.zip,fish_18_13.png
+威基瓦奇河,location_18,花豹慈鲷,Jaguar Guaporte,fish_18_14,static-10-18.zip,motion-13-18.zip,fish_18_14.png
+威基瓦奇河,location_18,北梭鱼,Bonefish,fish_18_15,static-10-18.zip,motion-13-18.zip,fish_18_15.png
+威基瓦奇河,location_18,红树笛鲷,Mangrove Snapper,fish_18_16,static-10-18.zip,motion-13-18.zip,fish_18_16.png
+威基瓦奇河,location_18,线纹鲈,Linesider,fish_18_17,static-10-18.zip,motion-13-18.zip,fish_18_17.png
+威基瓦奇河,location_18,斑尾鲷,Spot Tail,fish_18_18,static-10-18.zip,motion-13-18.zip,fish_18_18.png
+威基瓦奇河,location_18,孔雀鲈,Peacock Bass,fish_18_19,static-10-18.zip,motion-13-18.zip,fish_18_19.png
+威基瓦奇河,location_18,鼓鲈,Drummer,fish_18_20,static-10-18.zip,motion-13-18.zip,fish_18_20.png
+威基瓦奇河,location_18,灰石斑鱼,Gag Grouper,fish_18_21,static-10-18.zip,motion-13-18.zip,fish_18_21.png
+威基瓦奇河,location_18,鳙鱼,Bighead Carp,fish_18_22,static-10-18.zip,motion-13-18.zip,fish_18_22.png
+威基瓦奇河,location_18,小丑刀鱼,Clown Knifefish,fish_18_23,static-10-18.zip,motion-13-18.zip,fish_18_23.png
+威基瓦奇河,location_18,河海鲢,River Tarpon,fish_18_24,static-10-18.zip,motion-13-18.zip,fish_18_24.png
